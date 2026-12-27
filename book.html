@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a vehicle | PRIME RIDE</title>
+<meta name="description" content="Safe, comfortable and reliable taxi travel across Sri Lanka.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="header" id="top"><div class="wrap bar">
+<a class="logo" href="index.html#top"><b>PR</b><span>PRIME RIDE<small>TAXI SERVICE</small></span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+<nav id="nav" aria-label="Main"><a href="index.html#services">Services</a><a href="vehicles.html">Vehicles</a><a href="index.html#how">How It Works</a><a href="index.html#why">About</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a><a id="accountLink" href="login.html">Log in</a><a class="btn gold" href="book.html">Book Your Ride</a></nav>
+</div></div>
+<main id="main" class="page">
+<div class="wrap medium"><h1 class="page-title">Book your vehicle</h1><p id="notice" class="notice" hidden></p><ol class="steps" id="steps" aria-label="Booking progress"><li class="done" aria-current="step">Trip details</li><li>Fare summary</li><li>Confirmation and payment</li></ol><form id="bookForm" class="booking"><div class="fields two"><label>Full name<input name="customer_name" type="text" required minlength="2" maxlength="100" autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Phone (with country code)<input name="phone" type="tel" required pattern="\+?[0-9 \(\)\-]{7,20}" autocomplete="tel" placeholder="+94 77 123 4567"></label><label>Country<input name="country" type="text" required minlength="2" maxlength="60" autocomplete="country-name"></label><label>Vehicle<select name="vehicle_id" required></select></label><label>Currency<select name="currency" required></select></label><label>Pickup location<select name="pickup_location" required></select></label><label>Destination<select name="destination" required></select></label><label>Pickup date (Sri Lanka)<input name="pickup_date" type="date" required></label><label>Pickup time (Sri Lanka)<input name="pickup_time" type="time" required></label><label>Passengers<input name="passengers" type="number" required min="1" value="1"></label><label>Luggage items<input name="luggage" type="number" required min="0" value="0"></label><label class="full">Additional requests (exact address, flight number…)<textarea name="additional_requests" maxlength="500" rows="3"></textarea></label></div><button class="btn gold block gap">Review booking</button></form><section id="review" class="booking" hidden></section></div>
+</main>
+<footer class="footer"><div class="wrap foot">
+<div><a class="logo" href="index.html#top"><b>PR</b><span>PRIME RIDE<small>TAXI SERVICE</small></span></a><p>Your Journey. Our Pride.</p></div>
+<nav aria-label="Footer"><a href="index.html#services">Services</a><a href="vehicles.html">Vehicles</a><a href="index.html#how">How It Works</a><a href="index.html#why">About</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a><a href="cancellation-policy.html">Cancellation Policy</a><a href="refund-policy.html">Refund Policy</a></nav>
+<p>Serving travellers across Sri Lanka.</p>
+</div><p class="copy">© <span id="year"></span> PRIME RIDE TAXI SERVICE</p></footer>
+<script src="js/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/core.js"></script>
+<script src="js/main.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/book.js"></script>
+</body>
+</html>
